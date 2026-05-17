@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Світ Лінивця</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f7f2;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #5b8c5a, #8fb996);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    header h1 {
+      font-size: 48px;
+      margin-bottom: 15px;
+    }
+
+    header p {
+      font-size: 20px;
+    }
+
+    nav {
+      background: #3f5f3f;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #d8ffd8;
+    }
+
+    section {
+      padding: 60px 10%;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 15px;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    form {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 600px;
+      margin: auto;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+    }
+
+    button {
+      background: #5b8c5a;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #476d47;
+    }
+
+    footer {
+      background: #3f5f3f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Світ Лінивця</h1>
+    <p>Сайт про найспокійнішу тварину у світі</p>
+  </header>
+
+  <nav>
+    <a href="#about">Про лінивців</a>
+    <a href="#facts">Цікаві факти</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#contact">Контакти</a>
+  </nav>
+
+  <section id="about">
+    <h2>Про лінивців</h2>
+    <p>
+      Лінивці — це тварини, які живуть у тропічних лісах Південної Америки.
+      Вони більшість часу проводять на деревах і рухаються дуже повільно.
+    </p>
+  </section>
+
+  <section id="facts">
+    <h2>Цікаві факти</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Повільний спосіб життя</h3>
+        <p>Лінивці сплять до 15 годин на добу.</p>
+      </div>
+
+      <div class="card">
+        <h3>Життя на деревах</h3>
+        <p>Майже все життя вони проводять високо на деревах.</p>
+      </div>
+
+      <div class="card">
+        <h3>Добрі плавці</h3>
+        <p>Попри повільність, лінивці добре плавають.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Галерея</h2>
+
+    <div class="cards gallery">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?q=80&w=1200&auto=format&fit=crop" alt="Лінивець">
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516939884455-1445c8652f83?q=80&w=1200&auto=format&fit=crop" alt="Лінивець на дереві">
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1501706362039-c6e80948bb9b?q=80&w=1200&auto=format&fit=crop" alt="Милий лінивець">
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Зв'язок</h2>
+
+    <form>
+      <input type="text" placeholder="Ваше ім'я">
+      <input type="email" placeholder="Email">
+      <textarea rows="5" placeholder="Ваше повідомлення"></textarea>
+      <button type="submit">Надіслати</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Світ Лінивця | Навчальний проєкт</p>
+  </footer>
+
+</body>
+</html>
